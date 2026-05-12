@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "dev": "node src/server.js",
-    "go":"nodemon src/server.js",
+    "go": "nodemon src/server.js",
     "start": "node --watch src/server.js"
   },
   "keywords": [],
@@ -15,7 +15,16 @@
   "dependencies": {
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
+    "joi": "^18.2.1",
     "nodemon": "^3.1.14",
     "pg": "^8.20.0"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kxasanovjakhongir/rest-api.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kxasanovjakhongir/rest-api/issues"
+  },
+  "homepage": "https://github.com/kxasanovjakhongir/rest-api#readme"
 }

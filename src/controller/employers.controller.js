@@ -1,4 +1,4 @@
-import e from "express";
+
 import { pool } from "../config/db.js";
 
 const searchEmpolyer = async (req, res) => {
@@ -48,6 +48,13 @@ const addEmployer = async (req, res) => {
 const updateEmployer = async (req, res) => {
   try {
     const id = +req.params.id;
+    if(isNaN(id)){
+       return res.status(400).json({
+        success: false,
+        message: "ID son bolishi kerak",
+      });
+    }
+
     const { name, degree, salary, job_id } = req.body;
 
     if (!name || !degree || !salary || !job_id) {

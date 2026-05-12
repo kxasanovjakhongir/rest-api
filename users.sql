@@ -1,5 +1,6 @@
 
 
+
 CREATE TABLE employer(
     id BIGSERIAL NOT NULL PRIMARY KEY,
     name VARCHAR(60) NOT NULL,
